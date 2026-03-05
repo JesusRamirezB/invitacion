@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Invitación de Cumpleaños!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div id="audio-prompt-overlay" class="audio-prompt-overlay">
+        <div class="audio-prompt-box">
+            <h3>🎵 ¡Activar Sonido!</h3>
+            <p>¿Quieres reproducir la música de la fiesta?</p>
+            <div class="audio-buttons">
+                <button id="btn-audio-yes" class="btn btn-yes">Sí, adelante</button>
+                <button id="btn-audio-no" class="btn btn-no">No, gracias</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="invitation-card">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">¡YA<br>SON 5!</h1>
+                <img src="assets/img/sonic.png" alt="Sonic con pastel" class="sonic-img">
+            </div>
+        </header>
+
+        <section class="info-section">
+            <h2 class="subtitle">La Fiesta de<br>Andres Alexander Ramirez Torres</h2>
+
+            <div class="info-item">
+                <span class="icon">📅</span>
+                <p>Sábado 14 de Marzo, 5:00 PM</p>
+                <span class="icon">🕒</span>
+            </div>
+
+            <div class="info-item location">
+                <span class="icon">📍</span>
+                <p>En Miguel Hidalgo, 7, El Escoplo</p>
+            </div>
+        </section>
+
+        <section class="vip-zone">
+            <div class="vip-box">
+                <h3>¡Confirma tu asistencia!</h3>
+                <form id="rsvp-form">
+                    <input type="text" id="guest-name" placeholder="Tu nombre" required>
+                    <input type="text" id="guest-plus-one" placeholder="¿Vienes con alguien más?">
+
+                    <div class="buttons-container">
+                        <button type="button" id="btn-no" class="btn btn-no">
+                            <span class="btn-icon">✖</span> No podré ir
+                        </button>
+                        <button type="submit" id="btn-yes" class="btn btn-yes">
+                            <span class="btn-icon">✔</span> ¡Allí estaré!
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="decorations">
+                <img src="assets/img/aro.png" alt="Anillo" class="ring-img">
+                <span class="spark">⚡</span>
+                <img src="assets/img/tails.png" alt="Tails" class="tails-img">
+            </div>
+            <div class="ground-texture"></div>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
